@@ -210,8 +210,8 @@ The frontend application is deployed on **Vercel**.
 
 **CollabStudy** – A real-time collaborative study platform designed to make group learning more interactive and synchronized.
 
-**Frontend Repository:** [GitHub](https://github.com/Arunima2304/collab-frontend)
-
+**Frontend Repository:** [link](https://github.com/Arunima2304/collab-frontend)
+**Backend Repository:** [link](https://github.com/Arunima2304/collab-frontend)
 **Live Demo:** [Open CollabStudy](https://collab-frontend-git-main-arunimachakrabortys-projects.vercel.app)
 
 ---
